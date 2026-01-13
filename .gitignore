@@ -1,0 +1,7 @@
+git init
+git add .
+git commit -m "Complete React components and props assignment"
+# Create a repo on GitHub first, then:
+git remote add origin https://github.com/yourusername/react-components-manzi.git
+git branch -M main
+git push -u origin main
